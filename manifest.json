@@ -1,0 +1,27 @@
+{
+  "name": "ヤクワリマワシ｜班の役割ローテーション",
+  "short_name": "ヤクワリマワシ",
+  "description": "班ごとに司会・記録・発表・時計などの役割を、毎時間かたよらないように自動で回します。人数が役割より多い・少ない班にも対応し、これまでの回数を見て一番やっていない人に。大きく映す表示と、役割カードの印刷も。",
+  "id": "/yakuwari-mawashi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
